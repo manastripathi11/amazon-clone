@@ -1,0 +1,1 @@
+# This is the Amazon clone built using HTML and CSS
